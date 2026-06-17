@@ -86,6 +86,7 @@ constexpr SupportList<SessionMode> kSessionModeEarliestVersion = {
   {SessionMode::GRAPHICS_PIPELINE, 6},
   {SessionMode::AUTO_CPU, 6},
   {SessionMode::AUTO_GPU, 6},
+  {SessionMode::AUDIO_PERFORMANCE, 7},
 };
 
 constexpr SupportList<SessionTag> kSessionTagEarliestVersion {
@@ -218,6 +219,7 @@ bool SupportManager::sessionModeSupported(SessionMode type) {
             return false;
         case SessionMode::GRAPHICS_PIPELINE:
             return false;
+        case SessionMode::AUDIO_PERFORMANCE:
         default:
             return true;
     }
